@@ -7,26 +7,26 @@ import { motion } from "framer-motion";
 import { ArrowRight, BookOpen, Building2, Briefcase, Award, Users, Library, TrendingUp, Shield, Map, Star, Laptop, Trophy, ChevronLeft, ChevronRight, Calendar, Sparkles, Heart, Eye, X, Pause, Play } from "lucide-react";
 
 const PROGRAMMES = [
-  { 
-    name: "Computer Science And\nEngineering", 
+  {
+    name: "Computer Science And\nEngineering",
     image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=800&auto=format&fit=crop",
     intake: 90,
     href: "/programmes?branch=cse"
   },
-  { 
-    name: "Artificial Intelligence\n& Machine Learning", 
+  {
+    name: "Artificial Intelligence\n& Machine Learning",
     image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=800&auto=format&fit=crop",
     intake: 120,
     href: "/programmes?branch=aiml"
   },
-  { 
-    name: "Electronics &\nCommunication\nEngineering", 
+  {
+    name: "Electronics &\nCommunication\nEngineering",
     image: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=800&auto=format&fit=crop",
     intake: 60,
     href: "/programmes?branch=ece"
   },
-  { 
-    name: "Civil\nEngineering", 
+  {
+    name: "Civil\nEngineering",
     image: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800&auto=format&fit=crop",
     intake: 30,
     href: "/programmes?branch=civil"
@@ -125,7 +125,7 @@ const INNOVATION_LOGOS_TOP = [
 ];
 
 const INNOVATION_LOGOS_BOTTOM = [
-  "/logos/4.jpg", "/logos/5.png", "/logos/6.png", 
+  "/logos/4.jpg", "/logos/5.png", "/logos/6.png",
   "/logos/7.jpg", "/logos/8.jpeg", "/logos/9.jpeg"
 ];
 
@@ -153,8 +153,8 @@ const MESSAGES = [
   },
   {
     role: "Principal's Message",
-    name: "Dr. Ravindra Patil",
-    image: "/images/principal.jpeg",
+    name: "Dr. Sanjay Ankali",
+    image: "/images/principal.png",
     paragraphs: [
       "A.G.M College of Engineering & Technology is a known Institute since a decade for its qualitative teaching. I have seen students, even with low grades, reaching their highest possibility in terms of academic results. The environment enhances students to aim at their best as they are free from urban hazards.",
       "I extend my best wishes to all students in reaching their objectives and goals that lead to true success in their career path. I feel proud when our students reach new heights by achieving excellence in academics and lead society and nation in the fore front.",
@@ -197,11 +197,10 @@ function RotatingMessagesSection() {
             <button
               key={i}
               onClick={() => { setFade(false); setTimeout(() => { setActive(i); setFade(true); }, 200); }}
-              className={`px-4 py-2 rounded-full text-xs font-bold uppercase tracking-widest border transition-all duration-300 ${
-                active === i
+              className={`px-4 py-2 rounded-full text-xs font-bold uppercase tracking-widest border transition-all duration-300 ${active === i
                   ? "bg-[#0a192f] text-[#d4af37] border-[#0a192f]"
                   : "bg-white text-slate-400 border-slate-200 hover:border-[#0a192f] hover:text-[#0a192f]"
-              }`}
+                }`}
             >
               {m.role}
             </button>
@@ -257,9 +256,8 @@ function RotatingMessagesSection() {
                     <button
                       key={i}
                       onClick={() => { setFade(false); setTimeout(() => { setActive(i); setFade(true); }, 200); }}
-                      className={`rounded-full transition-all duration-500 ${
-                        active === i ? "w-8 h-2 bg-[#d4af37]" : "w-2 h-2 bg-slate-200 hover:bg-slate-400"
-                      }`}
+                      className={`rounded-full transition-all duration-500 ${active === i ? "w-8 h-2 bg-[#d4af37]" : "w-2 h-2 bg-slate-200 hover:bg-slate-400"
+                        }`}
                       aria-label={`Go to message ${i + 1}`}
                     />
                   ))}
@@ -333,7 +331,7 @@ function AdmissionsSection() {
       ref={sectionRef}
       className="py-24 bg-[#0a192f] text-white relative overflow-hidden"
       style={{
-        borderBottomLeftRadius:  scrolled ? "6rem" : "0",
+        borderBottomLeftRadius: scrolled ? "6rem" : "0",
         borderBottomRightRadius: scrolled ? "6rem" : "0",
         transition: "border-radius 0.7s cubic-bezier(0.4, 0, 0.2, 1)",
       }}
@@ -418,13 +416,13 @@ export function Hero() {
 
   return (
     <div className="w-full flex flex-col font-sans overflow-x-hidden bg-slate-50">
-      
+
       {/* Top Text Section (Matches Spice Garden Layout Reference) */}
       <section className="pt-6 lg:pt-10 pb-4 text-center">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
           <p className="text-[#d4af37] font-bold tracking-widest uppercase mb-4 text-sm">S.D.M. Jainmatt Trust®</p>
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-[5.5rem] font-serif text-[#0a192f] mb-4 leading-none uppercase">
-            A.G.M College of <br className="hidden md:block"/> Engineering & Technology
+            A.G.M College of <br className="hidden md:block" /> Engineering & Technology
             <span className="sr-only">, Chikodi</span>
           </h1>
           <h2 className="text-xl md:text-4xl font-serif italic text-slate-700 mb-4">
@@ -438,7 +436,7 @@ export function Hero() {
           <p className="text-slate-600 max-w-3xl mx-auto mb-6 text-sm md:text-base leading-relaxed">
             Join the radiant beacon of hope for technical excellence. Affiliated to Visvesvaraya Technological University, Belagavi. Approved by AICTE, New Delhi. Recognised by Government of Karnataka.
           </p>
-          
+
 
         </div>
       </section>
@@ -450,22 +448,22 @@ export function Hero() {
             <div>
               <p className="text-[10px] text-slate-400 font-bold tracking-widest mb-2 uppercase">Location</p>
               <p className="text-sm font-bold text-[#0a192f] uppercase mb-1">Nej-Shamanewadi</p>
-              <p className="text-[11px] text-slate-500 leading-tight">Tq: Chikkodi, Dist: Belagavi<br/>Karnataka - 591239</p>
+              <p className="text-[11px] text-slate-500 leading-tight">Tq: Chikkodi, Dist: Belagavi<br />Karnataka - 591239</p>
             </div>
             <div>
               <p className="text-[10px] text-slate-400 font-bold tracking-widest mb-2 uppercase">Affiliation</p>
               <p className="text-sm font-bold text-[#0a192f] uppercase mb-1">VTU, Belagavi</p>
-              <p className="text-[11px] text-slate-500 leading-tight">Visvesvaraya Technological<br/>University</p>
+              <p className="text-[11px] text-slate-500 leading-tight">Visvesvaraya Technological<br />University</p>
             </div>
             <div>
               <p className="text-[10px] text-slate-400 font-bold tracking-widest mb-2 uppercase">Approval</p>
               <p className="text-sm font-bold text-[#0a192f] uppercase mb-1">AICTE, New Delhi</p>
-              <p className="text-[11px] text-slate-500 leading-tight">All India Council for<br/>Technical Education</p>
+              <p className="text-[11px] text-slate-500 leading-tight">All India Council for<br />Technical Education</p>
             </div>
             <div>
               <p className="text-[10px] text-slate-400 font-bold tracking-widest mb-2 uppercase">Programmes</p>
               <p className="text-sm font-bold text-[#0a192f] uppercase mb-1">4 B.E. Courses</p>
-              <p className="text-[11px] text-slate-500 leading-tight">CSE, AI & ML, ECE, Civil<br/>Total Intake: 300+</p>
+              <p className="text-[11px] text-slate-500 leading-tight">CSE, AI & ML, ECE, Civil<br />Total Intake: 300+</p>
             </div>
           </div>
         </div>
@@ -619,7 +617,7 @@ export function Hero() {
       <section id="programmes" className="py-24 bg-slate-50 overflow-hidden">
 
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          
+
           {/* Header */}
           <div className="mb-12">
             <h2 className="text-sm font-bold text-[#d4af37] tracking-widest uppercase mb-3">Academic Programs</h2>
@@ -629,7 +627,7 @@ export function Hero() {
           </div>
 
           {/* Horizontally Scrollable Smoky Cards Container (Mobile/Tablet) | Grid (Desktop) */}
-          <div 
+          <div
             ref={scrollRef}
             className="flex lg:grid lg:grid-cols-4 gap-6 md:gap-8 overflow-x-auto lg:overflow-x-visible pb-8 pt-4 px-2 -mx-2 snap-x snap-mandatory scroll-smooth hide-scrollbar"
             style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
@@ -637,7 +635,7 @@ export function Hero() {
             {PROGRAMMES.map((prog, index) => (
               <Link
                 href={prog.href}
-                key={index} 
+                key={index}
                 className="group flex flex-col min-w-[320px] w-[85vw] sm:min-w-[400px] sm:w-[450px] lg:min-w-0 lg:w-full h-[450px] lg:h-[550px] shrink-0 snap-start rounded-[1.5rem] overflow-hidden shadow-lg border border-slate-100 cursor-pointer bg-white"
               >
                 {/* Image Section (70% height) */}
@@ -650,13 +648,13 @@ export function Hero() {
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 450px, 25vw"
                   />
                 </div>
-                
+
                 {/* Text Section (30% height) */}
                 <div className="h-[30%] w-full flex flex-col justify-center p-6 bg-white group-hover:bg-[#0a192f] transition-colors duration-500 border-t border-slate-100">
                   <h3 className="text-xl sm:text-2xl xl:text-[26px] font-black italic uppercase leading-none tracking-tighter text-[#0a192f] group-hover:text-white mb-auto whitespace-pre-line transition-colors duration-500">
                     {prog.name}
                   </h3>
-                  
+
                   <div className="flex items-center gap-2 mt-4">
                     <span className="text-[#d4af37] text-[11px] xl:text-[12px] font-extrabold tracking-widest uppercase">
                       Explore Programme
@@ -670,16 +668,16 @@ export function Hero() {
 
           {/* Carousel Nav Buttons placed below the cards to the left side ("other side"). Hidden on desktop as it's a grid. */}
           <div className="flex lg:hidden items-center gap-4 mt-6 px-2">
-            <button 
-              onClick={scrollLeft} 
-              className="w-14 h-14 rounded-full border-2 border-slate-300 flex items-center justify-center hover:border-[#0a192f] hover:bg-slate-100 text-[#0a192f] transition-all shadow-sm" 
+            <button
+              onClick={scrollLeft}
+              className="w-14 h-14 rounded-full border-2 border-slate-300 flex items-center justify-center hover:border-[#0a192f] hover:bg-slate-100 text-[#0a192f] transition-all shadow-sm"
               aria-label="Scroll left"
             >
               <ChevronLeft className="w-7 h-7" />
             </button>
-            <button 
-              onClick={scrollRight} 
-              className="w-14 h-14 rounded-full border-2 border-slate-300 flex items-center justify-center hover:border-[#0a192f] hover:bg-slate-100 text-[#0a192f] transition-all shadow-sm" 
+            <button
+              onClick={scrollRight}
+              className="w-14 h-14 rounded-full border-2 border-slate-300 flex items-center justify-center hover:border-[#0a192f] hover:bg-slate-100 text-[#0a192f] transition-all shadow-sm"
               aria-label="Scroll right"
             >
               <ChevronRight className="w-7 h-7" />
@@ -703,8 +701,8 @@ export function Hero() {
                 {FACULTIES.map((faculty, idx) => (
                   <div key={`f1-${idx}`} className="w-[280px] flex-shrink-0 group flex flex-col items-center bg-slate-50 rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-md transition-shadow duration-300">
                     <div className="relative w-32 h-32 mb-6 rounded-full overflow-hidden border-4 border-white shadow-lg group-hover:border-[#d4af37] transition-colors duration-300">
-                      <Image 
-                        src={faculty.image} 
+                      <Image
+                        src={faculty.image}
                         alt={faculty.name}
                         fill
                         className="object-cover"
@@ -720,8 +718,8 @@ export function Hero() {
                 {FACULTIES.map((faculty, idx) => (
                   <div key={`f2-${idx}`} className="w-[280px] flex-shrink-0 group flex flex-col items-center bg-slate-50 rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-md transition-shadow duration-300">
                     <div className="relative w-32 h-32 mb-6 rounded-full overflow-hidden border-4 border-white shadow-lg group-hover:border-[#d4af37] transition-colors duration-300">
-                      <Image 
-                        src={faculty.image} 
+                      <Image
+                        src={faculty.image}
                         alt={faculty.name}
                         fill
                         className="object-cover"
@@ -742,9 +740,9 @@ export function Hero() {
       <section className="py-24 bg-[#0a192f] text-white relative overflow-hidden">
         {/* Subtle background element */}
         <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-[#d4af37]/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none" />
-        
+
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl relative z-10">
-          
+
           {/* Header */}
           <div className="mb-12">
             <h2 className="text-sm font-bold text-[#d4af37] tracking-widest uppercase mb-3">Campus Highlights</h2>
@@ -758,15 +756,15 @@ export function Hero() {
             {BENTO_FEATURES.map((feature, idx) => {
               const Icon = feature.icon;
               return (
-                <div 
-                  key={idx} 
+                <div
+                  key={idx}
                   className="group relative py-4 lg:py-6 border-b border-white/10 hover:border-white/30 transition-colors duration-500 cursor-pointer overflow-hidden"
                 >
                   {/* Subtle Gradient Reveal */}
                   <div className="absolute inset-0 bg-gradient-to-r from-[#d4af37]/0 via-[#d4af37]/5 to-transparent -translate-x-full group-hover:translate-x-0 transition-transform duration-700 ease-out pointer-events-none" />
 
                   <div className="relative z-10 flex flex-col sm:flex-row sm:items-center justify-between gap-2 lg:gap-4">
-                    
+
                     {/* Number and Title */}
                     <div className="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-4 flex-1">
                       <span className="text-xs lg:text-sm font-bold text-[#d4af37] opacity-60 group-hover:opacity-100 group-hover:-translate-y-1 transition-all duration-300">
@@ -811,30 +809,30 @@ export function Hero() {
               College Bus Transportation
             </p>
           </div>
-          
+
           <div className="bg-slate-50 border border-slate-100 rounded-[2rem] p-8 md:p-16 shadow-sm relative mt-8">
             <p className="text-slate-500 mb-8 font-medium text-lg text-center mx-auto max-w-2xl">
               All routes seamlessly connect and converge at our state-of-the-art campus, ensuring reliable daily commutes for students.
             </p>
-            
+
             <div className="relative pt-8 md:pt-12 pb-4">
-              
+
               {/* SVG Connecting Dashed Lines Background */}
               {/* Desktop Hub & Spoke */}
               <div className="absolute inset-0 z-0 hidden md:block">
                 <svg className="w-full h-full text-[#0a192f]" preserveAspectRatio="none">
                   <defs>
                     <mask id="desktop-line-mask">
-                      <motion.rect 
-                        x="0" 
-                        y="0" 
-                        width="100%" 
-                        height="100%" 
-                        fill="white" 
-                        initial={{ y: "100%" }} 
-                        whileInView={{ y: "0%" }} 
-                        viewport={{ once: true }} 
-                        transition={{ duration: 1.5, ease: "easeOut" }} 
+                      <motion.rect
+                        x="0"
+                        y="0"
+                        width="100%"
+                        height="100%"
+                        fill="white"
+                        initial={{ y: "100%" }}
+                        whileInView={{ y: "0%" }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 1.5, ease: "easeOut" }}
                       />
                     </mask>
                   </defs>
@@ -854,16 +852,16 @@ export function Hero() {
                 <svg className="w-full h-full text-[#0a192f]" preserveAspectRatio="none">
                   <defs>
                     <mask id="mobile-line-mask">
-                      <motion.rect 
-                        x="0" 
-                        y="0" 
-                        width="100%" 
-                        height="100%" 
-                        fill="white" 
-                        initial={{ y: "100%" }} 
-                        whileInView={{ y: "0%" }} 
-                        viewport={{ once: true }} 
-                        transition={{ duration: 1.5, ease: "easeOut" }} 
+                      <motion.rect
+                        x="0"
+                        y="0"
+                        width="100%"
+                        height="100%"
+                        fill="white"
+                        initial={{ y: "100%" }}
+                        whileInView={{ y: "0%" }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 1.5, ease: "easeOut" }}
                       />
                     </mask>
                   </defs>
@@ -925,9 +923,10 @@ export function Hero() {
 
           {/* Animated Marquees (Responsive) */}
           <div className="flex relative mt-8 md:mt-12 w-full overflow-hidden before:absolute before:left-0 before:top-0 before:z-10 before:h-full before:w-[40px] md:before:w-[60px] before:bg-gradient-to-r before:from-slate-50 before:to-transparent after:absolute after:right-0 after:top-0 after:z-10 after:h-full after:w-[40px] md:after:w-[60px] after:bg-gradient-to-l after:from-slate-50 after:to-transparent flex-col gap-4 md:gap-6 py-4">
-            
+
             {/* Custom Marquee Animation Style */}
-            <style dangerouslySetInnerHTML={{__html: `
+            <style dangerouslySetInnerHTML={{
+              __html: `
               @keyframes scroll-left {
                 from { transform: translateX(0); }
                 to { transform: translateX(-50%); }
@@ -952,11 +951,11 @@ export function Hero() {
               <div className="flex items-center gap-8 pr-8">
                 {INNOVATION_LOGOS_TOP.map((logo, i) => (
                   <div key={`t1-${i}`} className="flex-shrink-0 w-32 h-20 sm:w-56 sm:h-32 bg-white rounded-2xl shadow-sm border border-slate-100 flex items-center justify-center p-4 sm:p-6 group hover:shadow-md transition-all hover:scale-105 duration-300 cursor-pointer">
-                    <Image 
-                      src={logo} 
-                      alt="Innovation Logo" 
-                      width={180} 
-                      height={100} 
+                    <Image
+                      src={logo}
+                      alt="Innovation Logo"
+                      width={180}
+                      height={100}
                       className="max-h-full max-w-full object-contain filter grayscale opacity-50 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500"
                     />
                   </div>
@@ -965,11 +964,11 @@ export function Hero() {
               <div className="flex items-center gap-8 pr-8">
                 {INNOVATION_LOGOS_TOP.map((logo, i) => (
                   <div key={`t2-${i}`} className="flex-shrink-0 w-32 h-20 sm:w-56 sm:h-32 bg-white rounded-2xl shadow-sm border border-slate-100 flex items-center justify-center p-4 sm:p-6 group hover:shadow-md transition-all hover:scale-105 duration-300 cursor-pointer">
-                    <Image 
-                      src={logo} 
-                      alt="Innovation Logo" 
-                      width={180} 
-                      height={100} 
+                    <Image
+                      src={logo}
+                      alt="Innovation Logo"
+                      width={180}
+                      height={100}
                       className="max-h-full max-w-full object-contain filter grayscale opacity-50 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500"
                     />
                   </div>
@@ -982,11 +981,11 @@ export function Hero() {
               <div className="flex items-center gap-8 pr-8">
                 {INNOVATION_LOGOS_BOTTOM.map((logo, i) => (
                   <div key={`b1-${i}`} className="flex-shrink-0 w-32 h-20 sm:w-56 sm:h-32 bg-white rounded-2xl shadow-sm border border-slate-100 flex items-center justify-center p-4 sm:p-6 group hover:shadow-md transition-all hover:scale-105 duration-300 cursor-pointer">
-                    <Image 
-                      src={logo} 
-                      alt="Innovation Logo" 
-                      width={180} 
-                      height={100} 
+                    <Image
+                      src={logo}
+                      alt="Innovation Logo"
+                      width={180}
+                      height={100}
                       className="max-h-full max-w-full object-contain filter grayscale opacity-50 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500"
                     />
                   </div>
@@ -995,11 +994,11 @@ export function Hero() {
               <div className="flex items-center gap-8 pr-8">
                 {INNOVATION_LOGOS_BOTTOM.map((logo, i) => (
                   <div key={`b2-${i}`} className="flex-shrink-0 w-32 h-20 sm:w-56 sm:h-32 bg-white rounded-2xl shadow-sm border border-slate-100 flex items-center justify-center p-4 sm:p-6 group hover:shadow-md transition-all hover:scale-105 duration-300 cursor-pointer">
-                    <Image 
-                      src={logo} 
-                      alt="Innovation Logo" 
-                      width={180} 
-                      height={100} 
+                    <Image
+                      src={logo}
+                      alt="Innovation Logo"
+                      width={180}
+                      height={100}
                       className="max-h-full max-w-full object-contain filter grayscale opacity-50 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500"
                     />
                   </div>
@@ -1042,11 +1041,11 @@ function EventsHighlightsSection() {
       if (e.key === "Escape") {
         setActiveModalIndex(null);
       } else if (e.key === "ArrowLeft") {
-        setActiveModalIndex((prev) => 
+        setActiveModalIndex((prev) =>
           prev !== null ? (prev === 0 ? EVENT_HIGHLIGHTS.length - 1 : prev - 1) : null
         );
       } else if (e.key === "ArrowRight") {
-        setActiveModalIndex((prev) => 
+        setActiveModalIndex((prev) =>
           prev !== null ? (prev === EVENT_HIGHLIGHTS.length - 1 ? 0 : prev + 1) : null
         );
       }
@@ -1068,12 +1067,12 @@ function EventsHighlightsSection() {
 
     if (diff > 50) {
       // Swiped left -> Next
-      setActiveModalIndex((prev) => 
+      setActiveModalIndex((prev) =>
         prev !== null ? (prev === EVENT_HIGHLIGHTS.length - 1 ? 0 : prev + 1) : null
       );
     } else if (diff < -50) {
       // Swiped right -> Prev
-      setActiveModalIndex((prev) => 
+      setActiveModalIndex((prev) =>
         prev !== null ? (prev === 0 ? EVENT_HIGHLIGHTS.length - 1 : prev - 1) : null
       );
     }
@@ -1171,7 +1170,8 @@ function EventsHighlightsSection() {
       </div>
 
       {/* Marquee Animation Styles for Continuous Scrolling */}
-      <style dangerouslySetInnerHTML={{__html: `
+      <style dangerouslySetInnerHTML={{
+        __html: `
         @keyframes event-scroll-right {
           0% {
             transform: translateX(-50%);
@@ -1203,7 +1203,7 @@ function EventsHighlightsSection() {
       `}} />
 
       {/* Scrolling Strip Container with Mobile Touch Support */}
-      <div 
+      <div
         className="relative w-full overflow-hidden py-3 rounded-2xl sm:rounded-3xl bg-gradient-to-b from-slate-50/70 to-slate-100/40 p-2 sm:p-4 border border-slate-200/60 shadow-inner"
         onTouchStart={() => setIsPaused(true)}
       >
@@ -1212,10 +1212,9 @@ function EventsHighlightsSection() {
         <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-8 sm:w-24 bg-gradient-to-l from-white via-white/80 to-transparent z-10" />
 
         {/* Marquee Strip: 2 duplicate sets side-by-side */}
-        <div 
-          className={`flex items-center w-max ${
-            scrollDirection === "right" ? "animate-event-right" : "animate-event-left"
-          } ${isPaused ? "is-paused" : ""}`}
+        <div
+          className={`flex items-center w-max ${scrollDirection === "right" ? "animate-event-right" : "animate-event-left"
+            } ${isPaused ? "is-paused" : ""}`}
         >
           {/* First Set of all 12 Images */}
           <div className="flex items-center gap-4 sm:gap-6 pr-4 sm:pr-6">
@@ -1239,13 +1238,12 @@ function EventsHighlightsSection() {
                   <span className="px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full bg-[#0a192f]/85 backdrop-blur-md text-white text-[10px] sm:text-[11px] font-semibold border border-white/20 shadow-xs">
                     Highlight #{String(item.id).padStart(2, "0")}
                   </span>
-                  <span className={`px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[10px] sm:text-[11px] font-bold shadow-xs backdrop-blur-md ${
-                    item.tag === "Blood Donation" 
-                      ? "bg-red-600/90 text-white" 
+                  <span className={`px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[10px] sm:text-[11px] font-bold shadow-xs backdrop-blur-md ${item.tag === "Blood Donation"
+                      ? "bg-red-600/90 text-white"
                       : item.tag === "Induction Program"
-                      ? "bg-[#d4af37]/90 text-[#0a192f]"
-                      : "bg-[#0a192f]/80 text-[#d4af37]"
-                  }`}>
+                        ? "bg-[#d4af37]/90 text-[#0a192f]"
+                        : "bg-[#0a192f]/80 text-[#d4af37]"
+                    }`}>
                     {item.tag}
                   </span>
                 </div>
@@ -1290,13 +1288,12 @@ function EventsHighlightsSection() {
                   <span className="px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full bg-[#0a192f]/85 backdrop-blur-md text-white text-[10px] sm:text-[11px] font-semibold border border-white/20 shadow-xs">
                     Highlight #{String(item.id).padStart(2, "0")}
                   </span>
-                  <span className={`px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[10px] sm:text-[11px] font-bold shadow-xs backdrop-blur-md ${
-                    item.tag === "Blood Donation" 
-                      ? "bg-red-600/90 text-white" 
+                  <span className={`px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[10px] sm:text-[11px] font-bold shadow-xs backdrop-blur-md ${item.tag === "Blood Donation"
+                      ? "bg-red-600/90 text-white"
                       : item.tag === "Induction Program"
-                      ? "bg-[#d4af37]/90 text-[#0a192f]"
-                      : "bg-[#0a192f]/80 text-[#d4af37]"
-                  }`}>
+                        ? "bg-[#d4af37]/90 text-[#0a192f]"
+                        : "bg-[#0a192f]/80 text-[#d4af37]"
+                    }`}>
                     {item.tag}
                   </span>
                 </div>
@@ -1323,13 +1320,13 @@ function EventsHighlightsSection() {
 
       {/* Interactive Lightbox Modal for Inspecting Event Highlights (Fully Responsive with Touch Swipe) */}
       {activeModalIndex !== null && (
-        <div 
+        <div
           className="fixed inset-0 z-[999] bg-black/90 backdrop-blur-md flex items-center justify-center p-3 sm:p-6"
           onClick={() => setActiveModalIndex(null)}
           onTouchStart={handleTouchStart}
           onTouchEnd={handleTouchEnd}
         >
-          <div 
+          <div
             className="relative max-w-5xl w-full max-h-[92vh] bg-[#0a192f] rounded-2xl sm:rounded-3xl overflow-hidden border border-slate-700/80 shadow-2xl flex flex-col"
             onClick={(e) => e.stopPropagation()}
           >
@@ -1345,7 +1342,7 @@ function EventsHighlightsSection() {
               </div>
 
               {/* Close Button */}
-              <button 
+              <button
                 type="button"
                 onClick={() => setActiveModalIndex(null)}
                 className="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-slate-800 hover:bg-slate-700 text-white flex items-center justify-center transition-colors cursor-pointer"
@@ -1357,8 +1354,8 @@ function EventsHighlightsSection() {
 
             {/* Modal Image Area */}
             <div className="relative w-full h-[45vh] sm:h-[60vh] md:h-[65vh] bg-black flex items-center justify-center">
-              <Image 
-                src={EVENT_HIGHLIGHTS[activeModalIndex].src} 
+              <Image
+                src={EVENT_HIGHLIGHTS[activeModalIndex].src}
                 alt={EVENT_HIGHLIGHTS[activeModalIndex].title}
                 fill
                 unoptimized

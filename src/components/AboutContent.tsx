@@ -94,11 +94,10 @@ function TabBar({
             <button
               key={tab.id}
               onClick={() => onSelect(tab.id)}
-              className={`shrink-0 px-5 sm:px-7 py-4 text-xs sm:text-sm font-bold uppercase tracking-widest border-b-2 transition-all duration-300 whitespace-nowrap ${
-                activeTab === tab.id
+              className={`shrink-0 px-5 sm:px-7 py-4 text-xs sm:text-sm font-bold uppercase tracking-widest border-b-2 transition-all duration-300 whitespace-nowrap ${activeTab === tab.id
                   ? "border-[#d4af37] text-[#0a192f]"
                   : "border-transparent text-slate-400 hover:text-[#0a192f] hover:border-slate-300"
-              }`}
+                }`}
             >
               {tab.label}
             </button>
@@ -347,10 +346,10 @@ export function AboutContent() {
 
       {activeTab === "principal" && (
         <MessageContent
-          name="Dr. Ravindra Patil"
+          name="Dr. Sanjay Ankali"
           role="Principal's Message"
-          imageSrc="/images/principal.jpeg"
-          imageAlt="Dr. Ravindra Patil - Principal"
+          imageSrc="/images/principal.png"
+          imageAlt="Dr. Sanjay Ankali - Principal"
           tagline="A Message of Achievement & Pride"
           paragraphs={[
             "A.G.M College of Engineering & Technology is been a known Institute since a decade, for its qualitative teaching. I have seen students, even with low grades reaching their highest possibility in terms of academic results. The environment around enhances the students to aim at their best as they are free from urban hazards.",
