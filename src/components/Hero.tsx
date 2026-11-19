@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, BookOpen, Building2, Briefcase, Award, Users, Library, TrendingUp, Shield, Map, Star, Laptop, Trophy, ChevronLeft, ChevronRight, Calendar, Sparkles, Heart, Eye, X, Pause, Play } from "lucide-react";
+import { OfficialNoticeTicker, OfficialNoticeSection } from "@/components/OfficialNotice";
 
 const PROGRAMMES = [
   {
@@ -341,11 +342,45 @@ function AdmissionsSection() {
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl relative z-10">
         {/* Header */}
-        <div className="mb-12">
-          <h2 className="text-sm font-bold text-[#d4af37] tracking-widest uppercase mb-3">Admissions 2026â€“27</h2>
+        <div className="mb-8">
+          <h2 className="text-sm font-bold text-[#d4af37] tracking-widest uppercase mb-3">Admissions 2026–27</h2>
           <p className="text-3xl md:text-5xl font-serif font-bold text-white leading-tight">
             Your Journey Starts Here
           </p>
+        </div>
+
+        {/* Management Quota Official Notice Banner */}
+        <div className="mb-8 p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-white/10 via-white/5 to-transparent border border-[#d4af37]/40 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div className="flex items-start sm:items-center gap-3">
+            <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse mt-1 sm:mt-0 shrink-0" />
+            <div>
+              <div className="flex items-center gap-2 flex-wrap">
+                <span className="text-[10px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-[#d4af37] text-[#0a192f]">
+                  Active Notice
+                </span>
+                <span className="text-xs uppercase tracking-widest font-bold text-[#d4af37]">
+                  Management Quota (1st Year B.E. 2026–27)
+                </span>
+              </div>
+              <p className="text-xs sm:text-sm text-slate-300 mt-1">
+                Admissions are open for eligible applicants on merit basis. Helpline: <strong>9108790808</strong>
+              </p>
+            </div>
+          </div>
+          <div className="flex items-center gap-2.5 shrink-0 w-full sm:w-auto">
+            <a
+              href="tel:9108790808"
+              className="text-xs font-bold text-[#0a192f] bg-[#d4af37] px-4 py-2 rounded-full hover:bg-white transition-colors"
+            >
+              Call 9108790808
+            </a>
+            <a
+              href="#official-admission-notice"
+              className="text-xs font-bold text-white border border-white/20 px-4 py-2 rounded-full hover:bg-white/10 transition-colors"
+            >
+              Read Full Notice
+            </a>
+          </div>
         </div>
 
         {/* Same list style as Salient Features */}
@@ -417,6 +452,9 @@ export function Hero() {
   return (
     <div className="w-full flex flex-col font-sans overflow-x-hidden bg-slate-50">
 
+      {/* Top Admissions Announcement Ticker */}
+      <OfficialNoticeTicker />
+
       {/* Top Text Section (Matches Spice Garden Layout Reference) */}
       <section className="pt-6 lg:pt-10 pb-4 text-center">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-6xl">
@@ -437,9 +475,11 @@ export function Hero() {
             Join the radiant beacon of hope for technical excellence. Affiliated to Visvesvaraya Technological University, Belagavi. Approved by AICTE, New Delhi. Recognised by Government of Karnataka.
           </p>
 
-
         </div>
       </section>
+
+      {/* Formal Official Institutional Admission Notice */}
+      <OfficialNoticeSection />
 
       {/* 4 Stats Blocks Row */}
       <section className="pb-8 relative z-10">
